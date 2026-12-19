@@ -50,11 +50,6 @@ The published study evaluates six forward PDE benchmarks spanning transport, ell
 | **Controlled evaluation** | Use matched training controls and fixed-grid analytical or numerical references to evaluate reconstruction accuracy. |
 | **Multi-field capability** | Apply the unified formulation to scalar PDEs and eight-field relativistic viscous-fluid benchmarks. |
 
-The liquid residual transformation (Eq. 18 of the paper) is
-
-$$\mathcal{L}_l(h)=h+\operatorname{Diag}(\alpha_l)\tanh(A_lh+c_l).$$
-
-Here $\alpha_l$ is a trainable channel-wise modulation vector. The matrices $A_l$ and biases $c_l$ are additional method-specific parameters, while the common feedforward backbone has the same dimensions as the matched plain PINN. All parameters are learned using the existing physics-only objective.
 
 <details>
 <summary>View the original framework figure (Fig. 1)</summary>
