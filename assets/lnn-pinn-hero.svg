@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="330" viewBox="0 0 1180 330" role="img" aria-labelledby="title description">
+  <title id="title">LNN-PINN — A Unified Physics-Only Training Framework with Liquid Residual Blocks</title>
+  <desc id="description">Scientific project banner with curved fluid streamlines and a luminous field-like visual in cyan, sapphire, violet and amber. The abstract artwork is decorative.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071522"/>
+      <stop offset="0.58" stop-color="#11283b"/>
+      <stop offset="1" stop-color="#152947"/>
+    </linearGradient>
+    <linearGradient id="flow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#68ebdb"/>
+      <stop offset="0.46" stop-color="#60b7fd"/>
+      <stop offset="0.78" stop-color="#b39bff"/>
+      <stop offset="1" stop-color="#ffd19b"/>
+    </linearGradient>
+    <radialGradient id="wash">
+      <stop offset="0" stop-color="#22658e" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#22658e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vortex">
+      <stop offset="0" stop-color="#e4bb83" stop-opacity="0.38"/>
+      <stop offset="0.45" stop-color="#7ca9f2" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#40b0c4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="field-grid" width="31" height="31" patternUnits="userSpaceOnUse">
+      <path d="M31 0H0V31" fill="none" stroke="#b0d9e9" stroke-opacity="0.06"/>
+    </pattern>
+    <clipPath id="frame"><rect x="2" y="2" width="1176" height="326" rx="23"/></clipPath>
+    <linearGradient id="ribbon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6cdfd9" stop-opacity="0.02"/>
+      <stop offset="0.56" stop-color="#65abc6" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#bd9cff" stop-opacity="0.23"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1178" height="328" rx="24" fill="url(#background)" stroke="#31516e" stroke-width="2"/>
+  <g clip-path="url(#frame)">
+    <rect x="2" y="2" width="1176" height="326" fill="url(#field-grid)"/>
+    <ellipse cx="1005" cy="154" rx="370" ry="260" fill="url(#wash)"/>
+    <ellipse cx="997" cy="123" rx="113" ry="106" fill="url(#vortex)"/>
+    <path d="M735 9 C845 48 821 188 930 238 S1127 222 1200 125 L1200 216 C1130 311 1003 319 900 267 S827 71 735 9Z" fill="url(#ribbon)"/>
+    <g fill="none" stroke="url(#flow)" stroke-linecap="round">
+      <path d="M757 -24 C878 26 865 137 916 205 C963 270 1098 291 1203 183" stroke-width="1.6" opacity="0.46"/>
+      <path d="M785 -29 C899 26 887 130 935 189 C997 263 1121 253 1210 158" stroke-width="1.8" opacity="0.61"/>
+      <path d="M813 -34 C925 29 909 124 958 174 C1012 235 1140 218 1212 138" stroke-width="2.1" opacity="0.86"/>
+      <path d="M846 -35 C948 34 933 108 978 153 C1038 212 1148 190 1220 109" stroke-width="2.4"/>
+      <path d="M883 -42 C969 35 954 94 1000 132 C1059 182 1165 155 1224 82" stroke-width="2" opacity="0.88"/>
+      <path d="M924 -44 C994 34 979 81 1022 110 C1088 153 1177 119 1229 51" stroke-width="1.7" opacity="0.64"/>
+      <path d="M966 -47 C1017 31 1004 64 1046 87 C1110 120 1189 87 1235 22" stroke-width="1.4" opacity="0.45"/>
+      <path d="M774 330 C804 270 831 243 890 247 C956 252 995 296 1078 285 S1170 249 1210 207" stroke-width="1.2" opacity="0.46"/>
+      <path d="M802 350 C855 283 893 276 952 289 C1030 313 1129 309 1214 246" stroke-width="1.3" opacity="0.46"/>
+    </g>
+    <g fill="none" stroke="#b9d8fa" stroke-opacity="0.45" stroke-width="1">
+      <ellipse cx="999" cy="123" rx="70" ry="59" transform="rotate(35 999 123)" stroke-dasharray="4 6"/>
+      <ellipse cx="999" cy="123" rx="99" ry="83" transform="rotate(35 999 123)" stroke-opacity="0.22"/>
+      <path d="M999 123L1061 171L1136 191M999 123L951 56" stroke-dasharray="3 5"/>
+    </g>
+    <g fill="#b8f5ef">
+      <circle cx="951" cy="56" r="4"/><circle cx="978" cy="153" r="4.6"/>
+      <circle cx="1061" cy="171" r="4"/><circle cx="1136" cy="191" r="3.4"/>
+    </g>
+    <circle cx="999" cy="123" r="9" fill="#ffca98" opacity="0.16"/>
+    <circle cx="999" cy="123" r="4.5" fill="#ffdea5"/>
+    <text x="1152" y="305" font-family="Consolas, monospace" font-size="13" fill="#adcbdf" text-anchor="end" letter-spacing="1.5">FIELDS · RESIDUALS · DYNAMICS</text>
+  </g>
+  <text x="63" y="59" fill="#9edbdc" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="2.4">COMPUTATIONAL PHYSICS · SCIENTIFIC MACHINE LEARNING</text>
+  <text x="58" y="163" fill="#f4f9ff" font-family="Segoe UI, Arial, sans-serif" font-size="90" font-weight="700" letter-spacing="-4">LNN-PINN</text>
+  <rect x="64" y="182" width="119" height="5" rx="2.5" fill="url(#flow)"/>
+  <text x="63" y="225" fill="#e1eff9" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="600">A Unified Physics-Only Training Framework</text>
+  <text x="63" y="259" fill="#e1eff9" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="600">with Liquid Residual Blocks</text>
+  <text x="64" y="296" fill="#b5d1df" font-family="Segoe UI, Arial, sans-serif" font-size="18">Scalar and coupled PDEs · Trainable feature propagation</text>
+</svg>
