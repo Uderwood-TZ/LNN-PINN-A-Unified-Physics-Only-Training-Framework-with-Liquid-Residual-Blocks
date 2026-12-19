@@ -11,7 +11,7 @@
 ![Benchmarks](https://img.shields.io/badge/Benchmarks-6%20PDE%20systems-6859BC?style=flat-square)
 [![GitHub stars](https://img.shields.io/github/stars/Uderwood-TZ/LNN-PINN-A-Unified-Physics-Only-Training-Framework-with-Liquid-Residual-Blocks?style=flat-square)](https://github.com/Uderwood-TZ/LNN-PINN-A-Unified-Physics-Only-Training-Framework-with-Liquid-Residual-Blocks/stargazers)
 
-**Ze Tao · Hanxuan Wang · Fujun Liu**
+**Ze Tao**
 
 📄 **Published in *Computer Physics Communications*, 326 (2026), 110237.**
 
